@@ -1,7 +1,7 @@
 {
   "name": "beadpowers",
   "description": "Skills for beads-powered workflows",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Phil Price",
     "email": "phil@pprice.me"
@@ -12,6 +12,6 @@
   "keywords": [
     "skills",
     "beads",
-    "brainstorming"
+    "superpowers"
   ]
 }

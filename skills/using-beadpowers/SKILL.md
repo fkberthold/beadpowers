@@ -1,33 +1,22 @@
 ---
 name: using-beadpowers
-description: Use when starting any conversation - establishes how to find and use beadpowers skills
+description: Use when starting any conversation - establishes how beadpowers fits with superpowers for planning work as beads
 ---
 
-**If even 1% chance a skill applies, YOU MUST invoke it. Not negotiable.**
+beadpowers adds beads tracking to the superpowers planning flow. Superpowers
+does the design and the plan. beadpowers turns the plan into beads.
 
-## Access
+## The flow
 
-Use the `Skill` tool with `beadpowers:` prefix. Follow skill content directly. Never Read skill files.
+1. `superpowers:brainstorming` to work out what to build.
+2. `superpowers:writing-plans` to write the plan file.
+3. `beadpowers:create-beads` to turn the plan into an epic and one task per plan task.
+4. Execute with `superpowers:subagent-driven-development` or `superpowers:executing-plans`. Claim and close each bead as its task runs.
 
-## The Rule
+Skip step 3 only when the project has no `.beads` directory.
 
-Invoke skills BEFORE any response or action. If wrong for situation, you don't need to use it.
+## Available skills
 
-## Red Flags (you're rationalizing)
+- `beadpowers:create-beads`: turn a superpowers plan, or a design, into beads
 
-- "Just a simple question" → Questions are tasks. Check skills.
-- "Need context first" → Skill check comes BEFORE exploration.
-- "I'll do this one thing first" → Check BEFORE doing anything.
-- "Skill is overkill" → Simple becomes complex. Use it.
-
-## Priority
-
-1. **Process skills first** (brainstorming) - HOW to approach
-2. **Implementation skills second** (create-beads) - guide execution
-
-"Build X" → brainstorming first, then create-beads.
-
-## Available Skills
-
-- `beadpowers:brainstorming` - Design refinement before implementation
-- `beadpowers:create-beads` - Create epics/tasks from designs
+Use the `Skill` tool with the `beadpowers:` prefix.
